@@ -1,4 +1,4 @@
-# Aviral Rawat Ji
+# Aviral Rawat
 
 **DevOps & Site Reliability Engineer (Telecom & Cloud Infrastructure)**  
 Noida, Uttar Pradesh, India  
@@ -6,7 +6,7 @@ Noida, Uttar Pradesh, India
 
 ---
 
-## 📌 Professional 
+## 📌 Professional Summary ji
 
 Results-driven **DevOps / Infrastructure Engineer** with a deep background in large-scale network operations, high-availability system rollouts, and incident lifecycle management. Experienced in automating operational workflows, running infrastructure upgrades, monitoring telemetry/KPIs, and managing distributed systems across complex multi-domain environments. Bridging deep telecom network domain knowledge with modern Cloud, Linux, CI/CD, and Containerization practices to drive system reliability and deployment automation.
 
